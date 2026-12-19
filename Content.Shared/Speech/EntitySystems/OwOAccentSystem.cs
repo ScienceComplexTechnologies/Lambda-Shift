@@ -20,6 +20,7 @@ public sealed partial class OwOAccentSystem : RelayAccentSystem<OwOAccentCompone
         new Dictionary<string, string>
         {
             { "you", "wu" },
+            { "ты", "ти" }, // Lambda-Tweak : Localization
         }.ToFrozenDictionary();
 
     public override string Accentuate(string message, Entity<OwOAccentComponent>? ent = null)
@@ -37,6 +38,10 @@ public sealed partial class OwOAccentSystem : RelayAccentSystem<OwOAccentCompone
             .Replace("r", "w")
             .Replace("R", "W")
             .Replace("l", "w")
-            .Replace("L", "W");
+            .Replace("L", "W")
+            // Lambda-Tweak : Localization
+            .Replace("р", "в").Replace("Р", "В")
+            .Replace("л", "в").Replace("Л", "В");
+            // Lambda-Tweak : Localization
     }
 }

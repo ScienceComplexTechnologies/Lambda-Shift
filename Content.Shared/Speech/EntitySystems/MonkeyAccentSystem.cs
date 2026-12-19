@@ -30,23 +30,23 @@ public sealed partial class MonkeyAccentSystem : RelayAccentSystem<MonkeyAccentC
                 {
                     foreach (var __ in word)
                     {
-                        accentedMessage.Append('O');
+                        accentedMessage.Append('У'); // Lambda-Tweak : Localization
                     }
 
                     if (random.NextDouble() >= 0.3)
-                        accentedMessage.Append('K');
+                        accentedMessage.Append('К'); // Lambda-Tweak : Localization
                 }
                 else
-                    accentedMessage.Append('O');
+                    accentedMessage.Append('У'); // Lambda-Tweak : Localization
             }
             else
             {
                 foreach (var __ in word)
                 {
                     if (random.NextDouble() >= 0.8)
-                        accentedMessage.Append('H');
+                        accentedMessage.Append('Г'); // Lambda-Tweak : Localization
                     else
-                        accentedMessage.Append('A');
+                        accentedMessage.Append('А'); // Lambda-Tweak : Localization
                 }
 
             }
