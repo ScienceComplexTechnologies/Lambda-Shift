@@ -19,6 +19,12 @@
   - sneeze!
   - sneezes!
   - sneezed!
+  # Lambda-Tweak : Localization
+  - чихнул
+  - чихнул!
+  - чихает
+  - чихает!
+  # Lambda-Tweak : Localization
 
 - type: emote
   id: Cough
@@ -42,6 +48,11 @@
     - cough!
     - coughs!
     - coughed!
+    # Lambda-Tweak : Localization
+    - кашель
+    - кашляет
+    - кашлянул
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: CatMeow
@@ -82,6 +93,10 @@
   chatTriggers:
     - yawn
     - yawns
+    # Lambda-Tweak : Localization
+    - зевок
+    - зевает
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Snore

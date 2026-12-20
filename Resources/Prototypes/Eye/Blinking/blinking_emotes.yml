@@ -6,3 +6,11 @@
   chatTriggers:
   - blink
   - blinks
+  # Lambda-Tweak : Localization
+  - моргает
+  - моргают
+  - моргнул
+  - моргнула
+  - моргнуло
+  - моргнули
+  # Lambda-Tweak : Localization

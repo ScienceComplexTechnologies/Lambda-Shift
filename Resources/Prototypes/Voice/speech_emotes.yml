@@ -25,6 +25,17 @@
     - yells
     - yelled
     - yelling
+    # Lambda-Tweak : Localization: Locale
+    - кричит
+    - кричит.
+    - кричит!
+    - орёт
+    - орёт.
+    - орёт!
+    - визжит
+    - визжит.
+    - визжит!
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Laugh
@@ -54,6 +65,15 @@
     - chortle
     - chortles
     - chortling
+    # Lambda-Tweak : Localization
+    - смеется
+    - смеётся
+    - хохочет
+    - хихикает
+    - хихикнул
+    - хихикнула
+    - ржёт
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Honk
@@ -72,6 +92,9 @@
     - honks
     - honked
     - honking
+    # Lambda-Tweak : Localization
+    - хонк
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Sigh
@@ -89,6 +112,11 @@
     - sigh
     - sighs
     - sighed
+    # Lambda-Tweak : Localization
+    - вздыхает
+    - вздохнул
+    - вздохнула
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Whistle
@@ -106,6 +134,11 @@
     - whistle
     - whistles
     - whistleblowing
+    # Lambda-Tweak : Localization
+    - свистит
+    - свистнул
+    - свистнула
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Crying
@@ -126,6 +159,10 @@
     - sob
     - sobs
     - sobbing
+    # Lambda-Tweak : Localization
+    - плачет
+    - рыдает
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Squish
@@ -144,6 +181,11 @@
     - squish
     - squishing
     - squishes
+    # Lambda-Tweak : Localization
+    - хлюпает
+    - хлюпнул
+    - хлюпнула
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Chitter
@@ -162,6 +204,11 @@
    - chitter
    - chitters
    - chittered
+   # Lambda-Tweak : Localization
+   - стрекочет
+   - застрекотал
+   - застрекотала
+   # Lambda-Tweak : Localization
 
 - type: emote
   id: Squeak
@@ -180,6 +227,11 @@
    - squeak
    - squeaks
    - squeaked
+   # Lambda-Tweak : Localization
+   - пищит
+   - пискнул
+   - пискнула
+   # Lambda-Tweak : Localization
 
 - type: emote
   id: Click
@@ -197,6 +249,11 @@
   chatTriggers:
    - click
    - clicks
+   # Lambda-Tweak : Localization
+   - клацает
+   - клацнул
+   - клацнула
+   # Lambda-Tweak : Localization
 
 - type: emote
   id: Hiss
@@ -216,6 +273,18 @@
   - hisses
   - hissed
   - hissing
+  # Lambda-Tweak : Localization
+  - шипит
+  - шипят
+  - зашипел
+  - зашипела
+  - зашипело
+  - зашипели
+  - прошипел
+  - прошипела
+  - прошипело
+  - прошипели
+  # Lambda-Tweak : Localization
 
 # Vulpkanin
 - type: emote
@@ -235,6 +304,11 @@
   - barks
   - barked
   - barking
+  # Lambda-Tweak : Localization
+  - лает
+  - залаял
+  - залаяла
+  # Lambda-Tweak : Localization
 
 - type: emote
   id: Snarl
@@ -253,6 +327,10 @@
   - snarls
   - snarled
   - snarling
+  # Lambda-Tweak : Localization
+  - зарычал
+  - зарычала
+  # Lambda-Tweak : Localization
 
 - type: emote
   id: Whine
@@ -271,6 +349,11 @@
   - whines
   - whined
   - whining
+  # Lambda-Tweak : Localization
+  - скулит
+  - заскулил
+  - заскулила
+  # Lambda-Tweak : Localization
 
 - type: emote
   id: Howl
@@ -289,6 +372,12 @@
   - howls
   - howling
   - howled
+# Lambda-Tweak : Localization
+  - воет
+  - завывает
+  - завыл
+  - завыла
+# Lambda-Tweak : Localization
 
 - type: emote
   id: Growl
@@ -307,6 +396,9 @@
   - growls
   - growled
   - growling
+  # Lambda-Tweak : Localization
+  - рычит
+  # Lambda-Tweak : Localization
 
 #vox
 - type: emote
@@ -327,6 +419,13 @@
   - caws
   - cawed
   - cawing
+  # Lambda-Tweak : Localization
+  - каркает
+  - каркнул
+  - каркнула
+  - каркнуло
+  - каркнули
+  # Lambda-Tweak : Localization
 
 # hand emotes
 - type: emote
@@ -345,6 +444,12 @@
     - claps
     - clapping
     - clapped
+    # Lambda-Tweak : Localization
+    - хлопает
+    - хлопает в ладоши
+    - апплодирует
+    - аплодирует
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: ClapSingle
@@ -364,6 +469,14 @@
     - claps her hands together
     - claps his hands together
     - claps its hands together
+    # Lambda-Tweak : Localization
+    - хлопнул
+    - хлопнула
+    - делает хлопок
+    - делает одиночный хлопок
+    - хлопнул в ладоши
+    - хлопнула в ладоши
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Snap
@@ -390,6 +503,20 @@
     - snaps its fingers
     - snapping fingers
     - snapped fingers
+    # Lambda-Tweak : Localization
+    - щелкает
+    - щелкнул
+    - щелкнула
+    - щёлкает
+    - щёлкнул
+    - щёлкнула
+    - щелкает пальцами
+    - щелкнул пальцами
+    - щелкнула пальцами
+    - щёлкает пальцами
+    - щёлкнул пальцами
+    - щёлкнула пальцами
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Thump
@@ -415,6 +542,13 @@
     - thumps her tail
     - thumps his tail
     - thumps its tail
+    # Lambda-Tweak : Localization
+    - стучит хвостом
+    - стукнул хвостом
+    - стукнула хвостом
+    - стукнул своим хвостом
+    - стукнула своим хвостом
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Salute
@@ -431,6 +565,12 @@
   chatTriggers:
     - salute
     - salutes
+    # Lambda-Tweak : Localization
+    - салютует
+    - отдаёт честь
+    - отдал честь
+    - отдала честь
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Gasp
@@ -443,6 +583,14 @@
    - gasp
    - gasps
    - gasped
+   # Lambda-Tweak : Localization
+   - задыхается
+   - не может вдохнуть
+   - ахает
+   - охает
+   - хватает ртом воздух
+   - вдыхает
+   # Lambda-Tweak : Localization
 
 - type: emote
   id: DefaultDeathgasp
@@ -454,6 +602,12 @@
   chatMessages: ["chat-emote-msg-deathgasp"]
   chatTriggers:
   - deathgasp
+  # Lambda-Tweak : Localization
+  - издаёт предсмертный хрип
+  - хрипит
+  - умирает
+  - умер
+  # Lambda-Tweak : Localization
 
 - type: emote
   id: KoboldDeathgasp
@@ -490,6 +644,11 @@
     - buzz
     - buzzed
     - buzzes
+    # Lambda-Tweak : Localization
+    - жужжит
+    - зажужжал
+    - зажужжала
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Weh
@@ -524,6 +683,11 @@
     - chirps
     - chirped
     - chirping
+    # Lambda-Tweak : Localization
+    - чирикает
+    - чирикнул
+    - чирикнула
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Flap
@@ -559,6 +723,9 @@
    - flutters her wings
    - flutters their wings
    - flutters its wings
+   # Lambda-Tweak : Localization
+   - махает крыльями
+   # Lambda-Tweak : Localization
 
 # Machine Emotes
 - type: emote
@@ -578,6 +745,9 @@
     - beeps
     - beeped
     - beeping
+    # Lambda-Tweak : Localization
+    - бип
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Chime
@@ -596,6 +766,9 @@
     - chimes
     - chimed
     - chiming
+    # Lambda-Tweak : Localization
+    - дзынь
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Buzz-Two
@@ -620,6 +793,14 @@
     - buzzes twice
     - buzzing twice
     - buzzed twice
+    # Lambda-Tweak : Localization
+    - бипбуп
+    - бип буп
+    - бип-буп
+    - бипбип
+    - бип бип
+    - бип-бип
+    # Lambda-Tweak : Localization
 
 - type: emote
   id: Ping
@@ -638,3 +819,6 @@
     - pings
     - pinged
     - pinging
+    # Lambda-Tweak : Localization
+    - пинг
+    # Lambda-Tweak : Localization
