@@ -33,7 +33,7 @@ git clone https://github.com/ScienceComplexTechnologies/Lambda-Shift.git
 ```
 2. Перейдите в директорию проекта и запустите ```RUN_THIS.py``` для инициализации подмодулей и скачивания движка:
 ```shell
-cd utopia-station
+cd Lambda-Shift
 python RUN_THIS.py
 ```
 3. Скомпилируйте проект:
