@@ -23,13 +23,13 @@ Space Station 14 это ремейк SS13, который работает на 
 
 Если вы желаете внести свой вклад в развитие проекта, рекомендуем предварительно ознакомиться с документацией, подготовленной командой официальных разработчиков, а также с техническим дизайн-документом проекта.
 
-[Официальная документация](https://github.com/KashRas2/Lambda-Shift/blob/master/CONTRIBUTING.md).
+[Официальная документация](https://github.com/ScienceComplexTechnologies/Lambda-Shift/blob/master/CONTRIBUTING.md).
 
 ## Сборка
 
 1. Сделайте клон данного репозитория:
 ```shell
-git clone https://github.com/KashRas2/Lambda-Shift.git
+git clone https://github.com/ScienceComplexTechnologies/Lambda-Shift.git
 ```
 2. Перейдите в директорию проекта и запустите ```RUN_THIS.py``` для инициализации подмодулей и скачивания движка:
 ```shell
@@ -46,9 +46,9 @@ dotnet build
 
 ## Лицензия
 
-Содержимое, добавленное в этот репозиторий после коммита af3e8aac56820d359d854f07d056317023381910 (`20 декабря 2026 02:55 UTC+3`), распространяется по лицензии GNU Affero General Public License версии 3.0, если не указано иное. См. [LICENSE-AGPLv3](https://github.com/KashRas2/Lambda-Shift/blob/master/LICENSE-AGPLv3.txt).
+Содержимое, добавленное в этот репозиторий после коммита 3b5e6dbf0945da36b6f15f9dafd46aacd4143504 (`25 декабря 2026 02:06 UTC+3`), распространяется по лицензии GNU Affero General Public License версии 3.0, если не указано иное. См. [LICENSE-AGPLv3](https://github.com/ScienceComplexTechnologies/Lambda-Shift/blob/master/LICENSE-AGPLv3.txt).
 
-Содержимое, добавленное в этот репозиторий до коммита af3e8aac56820d359d854f07d056317023381910 (`20 декабря 2026 02:55 UTC+3`), распространяется по лицензии MIT если не указано иное. См. [LICENSE](https://github.com/KashRas2/Lambda-Shift/blob/master/LICENSE.TXT).
+Содержимое, добавленное в этот репозиторий до коммита 3b5e6dbf0945da36b6f15f9dafd46aacd4143504 (`25 декабря 2026 02:06 UTC+3`), распространяется по лицензии MIT если не указано иное. См. [LICENSE](https://github.com/ScienceComplexTechnologies/Lambda-Shift/blob/master/LICENSE.TXT).
 
 Большинство ресурсов лицензированы по [CC-BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/deed.ru), если не указано иное. У ресурсов есть собственная лицензия и информация об авторском праве в метаданных файла.
 
